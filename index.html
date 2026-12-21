@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: https://ogp.me/ns#">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mike Bird</title>
+    <meta
+      name="description"
+      content="Mike Bird — Host of the Tool Use Podcast and AI & Engineering Lead at BoxOne Ventures. Helping you interface with the future of AI."
+    />
+
+    <!-- Favicon: green terminal prompt -->
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='16' fill='%23000000'/%3E%3Ctext x='50' y='70' font-size='52' text-anchor='middle' fill='%2300ff41' font-family='monospace' font-weight='bold'%3E%26gt;_%3C/text%3E%3C/svg%3E"
+    />
+
+    <!-- Monospace terminal font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Courier+Prime&family=VT323&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Your custom styles -->
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- Open Graph Protocol Meta Tags -->
+    <meta property="og:title" content="Mike Bird" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://mikebird.tech/" />
+    <meta property="og:image" content="https://mikebird.tech/me.png" />
+    <meta
+      property="og:description"
+      content="Host @ Tool Use Podcast | AI and Engineering Lead @ BoxOne Ventures - Helping you interface with the future of AI"
+    />
+    <meta property="og:site_name" content="Mike Bird" />
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:site" content="@MikeBirdTech" />
+    <meta name="twitter:title" content="Mike Bird" />
+    <meta
+      name="twitter:description"
+      content="Host @ Tool Use Podcast | AI and Engineering Lead @ BoxOne Ventures - Helping you interface with the future of AI"
+    />
+    <meta name="twitter:image" content="https://mikebird.tech/me.png" />
+  </head>
+
+  <body>
+    <div class="terminal">
+      <div class="terminal-header">
+        <div class="terminal-buttons">
+          <span class="btn close"></span>
+          <span class="btn minimize"></span>
+          <span class="btn maximize"></span>
+        </div>
+        <div class="terminal-title">mikebird@terminal: ~</div>
+      </div>
+
+      <div class="terminal-body">
+        <div class="terminal-content">
+          <!-- First prompt line - always visible -->
+          <div class="terminal-line">
+            <span class="prompt">guest@mikebird:~$</span>
+            <span class="cursor temp-cursor" id="cursor-1">█</span>
+            <span class="command" id="cmd-1">cat info.txt</span>
+          </div>
+
+          <!-- Info output block -->
+          <div class="output" id="info-output">
+            <div class="ascii-art">
+  ╔═══════════════════════════════════════════╗
+  ║                                           ║
+  ║               MIKE BIRD                   ║
+  ║                                           ║
+  ║       Host @ Tool Use Podcast             ║
+  ║     AI and Engineering Lead @ BoxOne      ║
+  ║                                           ║
+  ║     Helping you interface with the        ║
+  ║              future of AI                 ║
+  ║                                           ║
+  ╚═══════════════════════════════════════════╝
+            </div>
+          </div>
+
+          <!-- Second prompt line -->
+          <div class="terminal-line" id="prompt-2">
+            <span class="prompt">guest@mikebird:~$</span>
+            <span class="cursor temp-cursor" id="cursor-2">█</span>
+            <span class="command" id="cmd-2">ls -la links/</span>
+          </div>
+
+          <!-- Links output block -->
+          <div class="output links-output" id="links-output">
+            <div class="file-list">
+              <a href="https://cal.com/MikeBird" class="file-link" target="_blank">
+                <span class="file-icon">📅</span>
+                <span class="file-name">Schedule Meeting</span>
+              </a>
+              <a href="https://www.toolusepodcast.com/" class="file-link" target="_blank">
+                <span class="file-icon">🎙️</span>
+                <span class="file-name">Tool Use Podcast</span>
+              </a>
+              <a href="https://github.com/MikeBirdTech" class="file-link" target="_blank">
+                <span class="file-icon">💻</span>
+                <span class="file-name">GitHub</span>
+              </a>
+              <a href="https://x.com/MikeBirdTech" class="file-link" target="_blank">
+                <span class="file-icon">🐦</span>
+                <span class="file-name">Twitter</span>
+              </a>
+              <a href="https://www.linkedin.com/in/mikebirdtech/" class="file-link" target="_blank">
+                <span class="file-icon">💼</span>
+                <span class="file-name">LinkedIn</span>
+              </a>
+              <a href="https://www.youtube.com/@MikeBirdTech/" class="file-link" target="_blank">
+                <span class="file-icon">📺</span>
+                <span class="file-name">YouTube</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Final prompt line with interactive shell input -->
+          <div class="terminal-line" id="final-prompt">
+            <span class="prompt">guest@mikebird:~$</span>
+            <span class="typed" id="typed"></span>
+            <span class="cursor" id="cursor-final">█</span>
+            <input
+              type="text"
+              id="shell-input"
+              class="shell-input"
+              aria-label="Terminal command input"
+              autocomplete="off"
+              autocapitalize="off"
+              autocorrect="off"
+              spellcheck="false"
+            />
+          </div>
+
+          <div class="footer-line">
+            <p>© <span id="year"></span> Mike Bird | System uptime: <span id="uptime">∞</span> days</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
